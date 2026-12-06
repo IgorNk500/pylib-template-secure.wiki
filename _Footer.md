@@ -1,0 +1,1 @@
+## See the benefits of the **SHA-256** encryption method here: [SHA-256 Security](https://github.com/IgorNk500/pylib-template-secure/wiki/SHA%E2%80%90256-Security)
