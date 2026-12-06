@@ -18,3 +18,5 @@
 > If your environment isn't ready for SHA-256, you can keep creating SHA-1 repositories.
 >
 > Try creating a SHA-256 repository, then share your feedback or report issues in the [SHA-256 repositories community discussion](https://github.com/orgs/community/discussions/214481).
+
+***
